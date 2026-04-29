@@ -28,29 +28,27 @@
         <div class="game-wrapper">
             <div class="maze-container">
                 <canvas id="maze-canvas" width="400" height="400"></canvas>
-            </div>
-            <div class="minimap-container">
-                <h3 class="minimap-title">地图</h3>
-                <canvas id="minimap-canvas" width="150" height="150"></canvas>
+                <div class="minimap-container">
+                    <h3 class="minimap-title">地图</h3>
+                    <canvas id="minimap-canvas" width="100" height="100"></canvas>
+                </div>
+                <div class="control-buttons">
+                    <div class="control-row">
+                        <button class="control-btn" id="btn-up">↑</button>
+                    </div>
+                    <div class="control-row">
+                        <button class="control-btn" id="btn-left">←</button>
+                        <button class="control-btn" id="btn-down">↓</button>
+                        <button class="control-btn" id="btn-right">→</button>
+                    </div>
+                </div>
             </div>
         </div>
         
-        <div class="game-controls">
-            <div class="control-buttons">
-                <div class="control-row">
-                    <button class="control-btn" id="btn-up">↑</button>
-                </div>
-                <div class="control-row">
-                    <button class="control-btn" id="btn-left">←</button>
-                    <button class="control-btn" id="btn-down">↓</button>
-                    <button class="control-btn" id="btn-right">→</button>
-                </div>
-            </div>
-            <div class="game-buttons">
-                <button class="game-btn" id="btn-start">开始游戏</button>
-                <button class="game-btn" id="btn-restart">重新开始</button>
-                <button class="game-btn" id="btn-pause">暂停</button>
-            </div>
+        <div class="game-buttons">
+            <button class="game-btn" id="btn-start">开始游戏</button>
+            <button class="game-btn" id="btn-restart">重新开始</button>
+            <button class="game-btn" id="btn-pause">暂停</button>
         </div>
         
         <div class="game-messages">
